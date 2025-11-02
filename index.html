@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8" />
+<title>صفحتي الشخصية</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        /* ✅ خلفية نفس الصورة */
+        background: linear-gradient(180deg, #5b62e0, #8a4ccf);
+        text-align: center;
+        padding: 25px;
+        direction: rtl;
+    }
+    .card {
+        background: white;
+        width: 520px;
+        margin: auto;
+        padding: 35px;
+        border-radius: 22px;
+        box-shadow: 0 4px 28px rgba(0,0,0,0.12);
+    }
+    .top-images {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 20px;
+        margin-bottom: 30px;
+    }
+    .top-images img {
+        width: 220px;
+        height: 220px;
+        object-fit: cover;
+        border-radius: 20px;
+        border: 4px solid #dce4ec;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    }
+    h1 {
+        color: #222;
+        font-size: 30px;
+        margin-bottom: 15px;
+    }
+    h2 {
+        color: #333;
+        font-size: 22px;
+        margin-top: 25px;
+        margin-bottom: 10px;
+    }
+    p {
+        font-size: 19px;
+        color: #444;
+        text-align: center;
+    }
+    ul {
+        list-style: none;
+        padding: 0;
+        margin-top: 10px;
+    }
+    ul li {
+        font-size: 19px;
+        color: #444;
+        margin: 8px 0;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+    }
+    .dot {
+        width: 10px;
+        height: 10px;
+        background-color: #000;
+        border-radius: 50%;
+        display: inline-block;
+        box-shadow: 0px 0px 4px rgba(0,0,0,0.5);
+    }
+    .whatsapp-btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 12px;
+        background: #25D366;
+        color: white;
+        padding: 14px 25px;
+        border-radius: 12px;
+        width: 230px;
+        text-decoration: none;
+        font-size: 20px;
+        margin: 30px auto 0 auto;
+        transition: 0.25s;
+    }
+    .whatsapp-btn:hover {
+        background: #1eb255;
+    }
+    .whatsapp-btn img {
+        width: 30px;
+        height: 30px;
+    }
+</style>
+</head>
+<body>
+<div class="card">
+    <div class="top-images">
+        <img src="ll.jpg" alt="صورتي 1" />
+        <img src="kl.png" alt="صورتي 2" />
+    </div>
+    <h1>معلوماتي الشخصية</h1>
+    <h2>الاسم:</h2>
+    <p>جواد عبدالرحمن العياد</p>
+    <h2>الهوايات:</h2>
+    <ul>
+        <li><span class="dot"></span> الكورة</li>
+        <li><span class="dot"></span> الألعاب الإلكترونية</li>
+        <li><span class="dot"></span> HTML</li>
+    </ul>
+    <h2>الصف:</h2>
+    <p>أولى اثنين</p>
+</div>
+<a class="whatsapp-btn" href="https://www.whatsapp.com" target="_blank">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="واتساب" />
+    التواصل
+</a>
+</body>
+</html>
